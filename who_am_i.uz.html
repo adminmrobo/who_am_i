@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 언어 전환: ?lang=xx → 저장 후 이동 / 한국어 페이지에서만 저장된 언어·브라우저 언어로 자동 이동 / 번역 파일이 없으면 머문다 */
-(function(){var L=["ko", "en", "zh", "ja", "uz", "ru"],K="who_am_i_lang",CUR="uz",B="who_am_i",MISSING='Not uploaded yet / 아직 올라오지 않은 언어입니다';
+(function(){var L=["ko", "en", "zh", "ja", "uz", "ru","vi"],K="who_am_i_lang",CUR="uz",B="who_am_i",MISSING='Not uploaded yet / 아직 올라오지 않은 언어입니다';
 function f(l){return B+(l==='ko'?'':'.'+l)+'.html';}
 function save(l){try{localStorage.setItem(K,l);}catch(e){}}
 function go(l){var u=f(l)+location.hash;if(location.protocol==='file:'){location.replace(u);return;}
@@ -34,7 +34,7 @@ if(w&&w!=='ko'&&L.indexOf(w)>=0)go(w);
 <link rel="alternate" hreflang="zh-CN" href="who_am_i.zh.html">
 <link rel="alternate" hreflang="ja" href="who_am_i.ja.html">
 <link rel="alternate" hreflang="uz" href="who_am_i.uz.html">
-<link rel="alternate" hreflang="ru" href="who_am_i.ru.html">
+<link rel="alternate" hreflang="ru" href="who_am_i.ru.html"><link rel="alternate" hreflang="vi" href="who_am_i.vi.html">
 <link rel="alternate" hreflang="x-default" href="who_am_i.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -299,7 +299,7 @@ footer b{color:var(--text)}
 
 <nav class="toc" data-a="aria-label:ui.tocLabel">
   <div class="in">
-    <label class="langsel"><span aria-hidden="true">🌐</span><span class="sr">Til</span><select onchange="window.__setLang(this.value)"><option value="ko">한국어</option><option value="en">English</option><option value="zh">中文</option><option value="ja">日本語</option><option value="uz" selected>Oʻzbekcha</option><option value="ru">Русский</option></select></label>
+    <label class="langsel"><span aria-hidden="true">🌐</span><span class="sr">Til</span><select onchange="window.__setLang(this.value)"><option value="ko">한국어</option><option value="en">English</option><option value="zh">中文</option><option value="ja">日本語</option><option value="uz" selected>Oʻzbekcha</option><option value="ru">Русский</option><option value="vi">Tiếng Việt</option></select></label>
     <ul id="toc"></ul>
   </div>
 </nav>
@@ -437,7 +437,7 @@ footer b{color:var(--text)}
 
 <div class="langfab" id="langfab">
   <button type="button" aria-haspopup="true" aria-expanded="false" aria-label="Tilni tanlang">🌐 Oʻzbekcha</button>
-  <ul hidden><li><a href="who_am_i.html" lang="ko" data-l="ko">한국어</a></li><li><a href="who_am_i.en.html" lang="en" data-l="en">English</a></li><li><a href="who_am_i.zh.html" lang="zh-CN" data-l="zh">中文</a></li><li><a href="who_am_i.ja.html" lang="ja" data-l="ja">日本語</a></li><li><a href="who_am_i.uz.html" lang="uz" data-l="uz" aria-current="true">Oʻzbekcha</a></li><li><a href="who_am_i.ru.html" lang="ru" data-l="ru">Русский</a></li></ul>
+  <ul hidden><li><a href="who_am_i.html" lang="ko" data-l="ko">한국어</a></li><li><a href="who_am_i.en.html" lang="en" data-l="en">English</a></li><li><a href="who_am_i.zh.html" lang="zh-CN" data-l="zh">中文</a></li><li><a href="who_am_i.ja.html" lang="ja" data-l="ja">日本語</a></li><li><a href="who_am_i.uz.html" lang="uz" data-l="uz" aria-current="true">Oʻzbekcha</a></li><li><a href="who_am_i.ru.html" lang="ru" data-l="ru">Русский</a></li><li><a href="who_am_i.vi.html" lang="vi" data-l="vi">Tiếng Việt</a></li></ul>
 </div>
 <script>
 (function(){var w=document.getElementById('langfab'),b=w.querySelector('button'),u=w.querySelector('ul');
